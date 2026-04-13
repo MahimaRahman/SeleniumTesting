@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "jh6lcdzTPvI=",
+  "success": true,
+  "projectFilePath": "E:\\d drive\\AIUB\\ALL Semesters\\11th Semester\\ASP.Net\\projects\\SeleniumTesting\\SeleniumTesting\\SeleniumTesting.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\dotnetseleniumextras.waithelpers\\3.11.0\\dotnetseleniumextras.waithelpers.3.11.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\selenium.support\\4.43.0\\selenium.support.4.43.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\selenium.webdriver\\4.43.0\\selenium.webdriver.4.43.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\selenium.webdriver.chromedriver\\147.0.7727.5600\\selenium.webdriver.chromedriver.147.0.7727.5600.nupkg.sha512"
+  ],
+  "logs": []
+}
